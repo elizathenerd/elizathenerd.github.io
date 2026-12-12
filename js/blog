@@ -1,0 +1,72 @@
+// ============================================
+// BLOG FILTERING & INTERACTIONS
+// ============================================
+
+document.addEventListener('DOMContentLoaded', function() {
+    initBlogFilters();
+});
+
+function initBlogFilters() {
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const blogCards = document.querySelectorAll('.blog-card');
+    
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            const filterValue = this.getAttribute('data-filter');
+            
+            // Update active button
+            filterBtns.forEach(b => b.classList.remove('active'));
+            this.classList.add('active');
+            
+            // Filter cards with animation
+            blogCards.forEach(card => {
+                const cardFilter = card.getAttribute('data-filter');
+                
+                if (filterValue === 'all' || cardFilter === filterValue) {
+                    card.style.display = 'block';
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }, 10);
+                } else {
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(20px)';
+                    setTimeout(() => {
+                        card.style.display = 'none';
+                    }, 300);
+                }
+            });
+        });
+    });
+    
+    // Set initial animation for cards
+    blogCards.forEach(card => {
+        card.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(20px)';
+        setTimeout(() => {
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+        }, 10);
+    });
+}
+
+// Newsletter form handling
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.querySelector('.newsletter-form');
+    if (form) {
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = this.querySelector('input[type="email"]').value;
+            alert(`Thanks for subscribing with ${email}! 🎉`);
+            this.reset();
+        });
+    }
+});
+
+// Add smooth scroll for blog links
+document.querySelectorAll('.blog-card-link').forEach(link => {
+    link.addEventListener('click', function(e) {
+        // Allow navigation to work normally
+    });
+});
