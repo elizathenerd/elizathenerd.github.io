@@ -1,0 +1,262 @@
+/* ============================================
+   GLOBAL STYLES
+   Color Palette: Gold (#ffd700), Cyan (#00d9ff), 
+   Pink (#ff6eb4), Dark Background (#0a0e27)
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
+    color: #d4d4d4;
+    line-height: 1.6;
+}
+
+/* ============================================
+   NAVIGATION BAR
+   ============================================ */
+
+.navbar {
+    background: rgba(10, 14, 39, 0.95);
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #ff6eb4;
+    backdrop-filter: blur(10px);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pokeball-logo {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.pokeball-logo:hover {
+    transform: rotate(10deg) scale(1.1);
+}
+
+.pokeball {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    filter: drop-shadow(0 0 10px rgba(255, 110, 180, 0.3));
+    transition: all 0.3s ease;
+}
+
+.pokeball:hover {
+    filter: drop-shadow(0 0 20px rgba(255, 110, 180, 0.6));
+    transform: scale(1.1);
+}
+
+.nav-menu {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-link {
+    color: #d4d4d4;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    padding-bottom: 5px;
+    border-bottom: 3px solid transparent;
+}
+
+.nav-link:hover {
+    color: #ff6eb4;
+    border-bottom-color: #ff6eb4;
+}
+
+.nav-link.active {
+    color: #ff6eb4;
+    border-bottom: 3px solid #ff6eb4;
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        gap: 15px;
+        font-size: 0.85rem;
+    }
+    
+    .pokeball {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* ============================================
+   POKÉBALL ANIMATIONS
+   ============================================ */
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.pokeball.spinning {
+    animation: spin 2s linear infinite;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+
+.footer {
+    background: #1a1f3a;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 2px solid #ff6eb4;
+    margin-top: 60px;
+}
+
+.footer p {
+    margin: 0;
+    color: #b0b0b0;
+    font-size: 0.95rem;
+}
+
+.social-links {
+    margin-top: 15px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.social-links a {
+    color: #ff6eb4;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #00d9ff;
+    transform: translateY(-3px);
+}
+
+/* ============================================
+   GENERAL TYPOGRAPHY
+   ============================================ */
+
+h1, h2, h3, h4, h5, h6 {
+    color: #ff6eb4;
+    font-weight: 900;
+}
+
+a {
+    color: #00d9ff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #ffd700;
+}
+
+button {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mt-20 {
+    margin-top: 20px;
+}
+
+.mb-20 {
+    margin-bottom: 20px;
+}
+
+.mt-40 {
+    margin-top: 40px;
+}
+
+.mb-40 {
+    margin-bottom: 40px;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        padding: 10px 15px;
+    }
+    
+    .nav-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .nav-menu {
+        gap: 8px;
+        font-size: 0.8rem;
+    }
+    
+    .pokeball {
+        width: 35px;
+        height: 35px;
+    }
+}
