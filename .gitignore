@@ -1,0 +1,71 @@
+# Operating System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Node & npm
+node_modules/
+npm-debug.log
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Build & Distribution
+dist/
+build/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# Local env files
+.env
+.env.local
+.env.*.local
+
+# Backup files
+*BACKUP*
+*backup*
+*.bak
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS specific
+.AppleDouble
+.LSOverride
+*.lnk
+
+# Custom ignore for portfolio
+# Uncomment to ignore large files
+# *.psd
+# *.ai
+# *.sketch
