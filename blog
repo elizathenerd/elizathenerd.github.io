@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Elizabeth Orr | Engineer. Leader. Advocate.</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/blog.css">
+</head>
+<body>
+    <!-- Navigation (from main.js) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="pokeball-logo">
+                <svg class="pokeball" viewBox="0 0 100 100" onclick="goHome()">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#ff6eb4" stroke-width="3"/>
+                    <circle cx="50" cy="50" r="6" fill="#ff6eb4"/>
+                    <line x1="50" y1="6" x2="50" y2="22" stroke="#ff6eb4" stroke-width="3"/>
+                    <line x1="94" y1="50" x2="78" y2="50" stroke="#ff6eb4" stroke-width="3"/>
+                    <line x1="50" y1="94" x2="50" y2="78" stroke="#ff6eb4" stroke-width="3"/>
+                    <line x1="6" y1="50" x2="22" y2="50" stroke="#ff6eb4" stroke-width="3"/>
+                </svg>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="blog.html" class="nav-link active">Blog</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="resume.html" class="nav-link">Resume</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- BLOG HERO SECTION -->
+    <section class="blog-hero">
+        <div class="blog-hero-content">
+            <h1>Stories From The Field</h1>
+            <p>Engineering insights. Leadership lessons. Women in STEM. Travel adventures.</p>
+            <p class="tagline">Polished by Purpose. Powered by Results.</p>
+        </div>
+    </section>
+
+    <!-- CATEGORY FILTERS -->
+    <section class="blog-filters">
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All Posts</button>
+            <button class="filter-btn" data-filter="travel">Work & Travel</button>
+            <button class="filter-btn" data-filter="women-in-stem">Women in STEM</button>
+            <button class="filter-btn" data-filter="leadership">Leadership</button>
+            <button class="filter-btn" data-filter="lessons">Lessons Learned</button>
+        </div>
+    </section>
+
+    <!-- FEATURED POST -->
+    <section class="featured-post">
+        <div class="featured-container">
+            <div class="featured-image">
+                <img src="https://via.placeholder.com/800x400?text=Featured+Post" alt="Featured post image">
+                <span class="featured-badge">Featured</span>
+            </div>
+            <div class="featured-content">
+                <span class="featured-category">leadership</span>
+                <h2>From IO Checker to TI Lead: My Journey in Controls Engineering</h2>
+                <p>How I went from zero controls experience to leading a team on a multi-million dollar project in Amarillo. The challenges, the wins, and what I learned about leadership along the way.</p>
+                <div class="featured-meta">
+                    <span class="publish-date">May 5, 2025</span>
+                    <span class="read-time">8 min read</span>
+                </div>
+                <a href="blog/post-01-io-to-ti-lead.html" class="read-more-btn">Read Full Story →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOG POSTS GRID -->
+    <section class="blog-posts-section">
+        <div class="blog-container">
+            <div class="blog-grid" id="blogGrid">
+                <!-- Posts will be loaded here by JavaScript -->
+                
+                <!-- POST CARD 1 -->
+                <article class="blog-card" data-filter="travel">
+                    <div class="blog-card-image">
+                        <img src="https://via.placeholder.com/400x250?text=Traveling+Engineer" alt="Traveling engineer">
+                    </div>
+                    <div class="blog-card-content">
+                        <span class="blog-category travel">Work & Travel</span>
+                        <h3>Living Out of a Suitcase: The Traveling Engineer's Survival Guide</h3>
+                        <p>Tips and tricks for staying productive, healthy, and sane while traveling between job sites. From FactoryTalk setups in hotel rooms to meal prep in temporary apartments.</p>
+                        <div class="blog-meta">
+                            <span class="date">May 1, 2025</span>
+                            <span class="read-time">6 min</span>
+                        </div>
+                    </div>
+                    <a href="blog/post-02-traveling-engineer.html" class="blog-card-link">Read</a>
+                </article>
+
+                <!-- POST CARD 2 -->
+                <article class="blog-card" data-filter="women-in-stem">
+                    <div class="blog-card-image">
+                        <img src="https://via.placeholder.com/400x250?text=Woman+in+Engineering" alt="Woman in engineering">
+                    </div>
+                    <div class="blog-card-content">
+                        <span class="blog-category women">Women in STEM</span>
+                        <h3>Pink Safety Vest: Breaking Barriers in a Male-Dominated Field</h3>
+                        <p>My journey as a woman in controls engineering. The challenges I've faced, how I've overcome them, and why representation in STEM matters. Featuring my iconic pink safety vest.</p>
+                        <div class="blog-meta">
+                            <span class="date">April 28, 2025</span>
+                            <span class="read-time">7 min</span>
+                        </div>
+                    </div>
+                    <a href="blog/post-03-women-in-stem.html" class="blog-card-link">Read</a>
+                </article>
+
+                <!-- POST CARD 3 -->
+                <article class="blog-card" data-filter="lessons">
+                    <div class="blog-card-image">
+                        <img src="https://via.placeholder.com/400x250?text=Chiller+Systems" alt="Chiller systems">
+                    </div>
+                    <div class="blog-card-content">
+                        <span class="blog-category lessons">Lessons Learned</span>
+                        <h3>The Chiller That Almost Froze Everything: What I Learned</h3>
+                        <p>A deep dive into a critical system failure, how we diagnosed it, and the engineering lessons that will stay with me forever. SCADA debugging, PLC logic, and thinking like a troubleshooter.</p>
+                        <div class="blog-meta">
+                            <span class="date">April 20, 2025</span>
+                            <span class="read-time">9 min</span>
+                        </div>
+                    </div>
+                    <a href="blog/post-04-chiller-lessons.html" class="blog-card-link">Read</a>
+                </article>
+
+                <!-- POST CARD 4 -->
+                <article class="blog-card" data-filter="leadership">
+                    <div class="blog-card-image">
+                        <img src="https://via.placeholder.com/400x250?text=Team+Leadership" alt="Team leadership">
+                    </div>
+                    <div class="blog-card-content">
+                        <span class="blog-category leadership">Leadership</span>
+                        <h3>Leading When You're The Youngest On The Team</h3>
+                        <p>Strategies for earning respect, building trust, and leading effectively when most of your team has more years of experience. How I went from peer to supervisor.</p>
+                        <div class="blog-meta">
+                            <span class="date">April 15, 2025</span>
+                            <span class="read-time">7 min</span>
+                        </div>
+                    </div>
+                    <a href="blog/post-05-leading-young.html" class="blog-card-link">Read</a>
+                </article>
+
+                <!-- POST CARD 5 -->
+                <article class="blog-card" data-filter="travel">
+                    <div class="blog-card-image">
+                        <img src="https://via.placeholder.com/400x250?text=Project+Plaid+Abilene" alt="Project Plaid">
+                    </div>
+                    <div class="blog-card-content">
+                        <span class="blog-category travel">Work & Travel</span>
+                        <h3>Project Plaid: Building a Controls System From Scratch in Abilene</h3>
+                        <p>An inside look at a 20-chiller system setup. The technical challenges, the people involved, and what goes into commissioning a complex HVAC system in Texas heat.</p>
+                        <div class="blog-meta">
+                            <span class="date">April 8, 2025</span>
+                            <span class="read-time">10 min</span>
+                        </div>
+                    </div>
+                    <a href="blog/post-06-project-plaid.html" class="blog-card-link">Read</a>
+                </article>
+
+                <!-- POST CARD 6 -->
+                <article class="blog-card" data-filter="women-in-stem">
+                    <div class="blog-card-image">
+                        <img src="https://via.placeholder.com/400x250?text=STEM+Mentorship" alt="STEM mentorship">
+                    </div>
+                    <div class="blog-card-content">
+                        <span class="blog-category women">Women in STEM</span>
+                        <h3>Why I Mentor First-Year Engineers (And Why You Should Too)</h3>
+                        <p>The power of mentorship. How I'm giving back to the FYE program, what I look for in mentees, and how lifting others up lifts you up too.</p>
+                        <div class="blog-meta">
+                            <span class="date">March 30, 2025</span>
+                            <span class="read-time">6 min</span>
+                        </div>
+                    </div>
+                    <a href="blog/post-07-mentorship.html" class="blog-card-link">Read</a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SIGNUP -->
+    <section class="blog-newsletter">
+        <div class="newsletter-container">
+            <h2>Get New Posts In Your Inbox</h2>
+            <p>Stories about engineering, leadership, and breaking barriers.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="your@email.com" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer (from main.js) -->
+    <footer class="footer">
+        <p>&copy; 2025 Elizabeth Orr. All rights reserved.</p>
+        <div class="social-links">
+            <a href="https://github.com/elizathenerd" target="_blank">GitHub</a>
+            <a href="https://linkedin.com/in/elizabethorr" target="_blank">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/blog.js"></script>
+</body>
+</html>
