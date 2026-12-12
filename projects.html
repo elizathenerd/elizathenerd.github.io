@@ -1,1 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Elizabeth Orr</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,900;1,400;1,900&family=Raleway:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <style>
+        .navbar { background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%); }
+        .footer { background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%); }
+        
+        .page-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
 
+        .page-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .page-header h1 {
+            font-size: 3.5rem;
+            color: #ffd700;
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .page-header p {
+            font-size: 1.2rem;
+            color: #a0a0a0;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .project-timeline {
+            position: relative;
+            padding: 40px 0;
+        }
+
+        .project-timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 3px;
+            height: 100%;
+            background: linear-gradient(180deg, #ffd700 0%, #00d9ff 100%);
+        }
+
+        .project-item {
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .project-item:nth-child(odd) .project-content {
+            margin-left: 0;
+            margin-right: 52%;
+            text-align: right;
+        }
+
+        .project-item:nth-child(even) .project-content {
+            margin-left: 52%;
+            text-align: left;
+        }
+
+        .project-dot {
+            position: absolute;
+            left: 50%;
+            top: 20px;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 20px;
+            background: #ffd700;
+            border: 3px solid #0a0e27;
+            border-radius: 50%;
+            z-index: 10;
+        }
+
+        .project-content {
+            background: linear-gradient(135deg, rgba(26, 31, 58, 0.8), rgba(26, 31, 58, 0.5));
+            border: 2px solid rgba(255, 215, 0, 0.2);
+            border-radius: 12px;
+            padding: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .project-item:hover .project-content {
+            border-color: #ffd700;
+            box-shadow: 0 0 30px rgba(255, 215, 0, 0.2);
+        }
+
+        .project-content h3 {
+            font-size: 1.5rem;
+            color: #ffd700;
+            margin: 0 0 10px 0;
+        }
+
+        .project-date {
+            color: #00d9ff;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .project-content p {
+            color: #a0a0a0;
+            line-height: 1.6;
+            margin: 10px 0;
+        }
+
+        .project-tools {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+
+        .tool-tag {
+            background: rgba(0, 217, 255, 0.1);
+            border: 1px solid #00d9ff;
+            color: #00d9ff;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 768px) {
+            .project-timeline::before {
+                left: 10px;
+            }
+
+            .project-item:nth-child(odd) .project-content,
+            .project-item:nth-child(even) .project-content {
+                margin-left: 50px;
+                margin-right: 0;
+                text-align: left;
+            }
+
+            .project-dot {
+                left: 10px;
+            }
+
+            .page-header h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">E.O</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-container">
+        
+        <div class="page-header">
+            <h1>Project Timeline</h1>
+            <p>A detailed look at my professional journey and key accomplishments</p>
+        </div>
+
+        <div class="project-timeline">
+
+            <div class="project-item">
+                <div class="project-dot"></div>
+                <div class="project-content">
+                    <h3>System Owner - HVAC & Chiller Systems</h3>
+                    <p class="project-date">2024 - Present | Project Plaid, Abilene, TX</p>
+                    <p>Advanced from IO Checker to System Owner within 18 months, managing comprehensive chiller system architecture including 20-chiller staging logic and thermal management systems.</p>
+                    <p><strong>Key Achievements:</strong> Engineered stage-down recovery logic, managed cross-functional teams (IO checkers, trades), wrote client reports, optimized SCADA programming.</p>
+                    <div class="project-tools">
+                        <span class="tool-tag">SCADA</span>
+                        <span class="tool-tag">PLC</span>
+                        <span class="tool-tag">Leadership</span>
+                        <span class="tool-tag">Systems Design</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-dot"></div>
+                <div class="project-content">
+                    <h3>TI Lead - Llano Project</h3>
+                    <p class="project-date">May 2025 - Present | Amarillo, TX</p>
+                    <p>Promoted to Technical Integration Lead on new project launch, establishing baseline procedures and standardized startup protocols for fresh system deployment.</p>
+                    <p><strong>Key Achievements:</strong> Creating project framework from scratch, implementing lessons learned from previous projects, leading team onboarding and training.</p>
+                    <div class="project-tools">
+                        <span class="tool-tag">Project Leadership</span>
+                        <span class="tool-tag">Process Design</span>
+                        <span class="tool-tag">Team Management</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-dot"></div>
+                <div class="project-content">
+                    <h3>Automated Data Management System</h3>
+                    <p class="project-date">2024 | Multiple Projects</p>
+                    <p>Designed and implemented Power Automate workflows connecting SharePoint, Excel, and project databases to eliminate manual data entry and reduce processing errors.</p>
+                    <p><strong>Key Achievements:</strong> 60% reduction in manual processing time, standardized data entry across projects, maintained identical choice values for seamless mapping.</p>
+                    <div class="project-tools">
+                        <span class="tool-tag">Power Automate</span>
+                        <span class="tool-tag">SharePoint</span>
+                        <span class="tool-tag">Excel</span>
+                        <span class="tool-tag">Process Automation</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-dot"></div>
+                <div class="project-content">
+                    <h3>Customized Virtual Machine Development</h3>
+                    <p class="project-date">2024 | Ongoing</p>
+                    <p>Built fully customized VM from scratch with pre-configured software stack including FactoryTalk Linx, RSLinx, and all necessary tools, enabling zero-setup onboarding.</p>
+                    <p><strong>Key Achievements:</strong> Reduced onboarding time from days to minutes, created standardized environment for team consistency, designed for scalability across future projects.</p>
+                    <div class="project-tools">
+                        <span class="tool-tag">Linux/VM</span>
+                        <span class="tool-tag">FactoryTalk</span>
+                        <span class="tool-tag">Systems Admin</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-dot"></div>
+                <div class="project-content">
+                    <h3>Python Data Analysis & Automation</h3>
+                    <p class="project-date">2024 - Present</p>
+                    <p>Developed Python scripts for real-time HVAC system performance analysis, enabling predictive maintenance and system optimization insights.</p>
+                    <p><strong>Key Achievements:</strong> Created reusable data processing pipeline, integrated with SCADA systems, provided actionable insights for system optimization.</p>
+                    <div class="project-tools">
+                        <span class="tool-tag">Python</span>
+                        <span class="tool-tag">Data Analysis</span>
+                        <span class="tool-tag">Automation</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-dot"></div>
+                <div class="project-content">
+                    <h3>Personal Portfolio Website</h3>
+                    <p class="project-date">2025 | Ongoing</p>
+                    <p>Designed and built interactive portfolio website showcasing technical work, featuring custom CSS animations, responsive design, and GitHub Pages deployment.</p>
+                    <p><strong>Key Achievements:</strong> Created engaging Pokéball navigation UI, implemented carousel gallery, built modular CSS architecture, optimized mobile experience.</p>
+                    <div class="project-tools">
+                        <span class="tool-tag">HTML/CSS/JS</span>
+                        <span class="tool-tag">GitHub Pages</span>
+                        <span class="tool-tag">Web Design</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2025 Elizabeth Orr. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
