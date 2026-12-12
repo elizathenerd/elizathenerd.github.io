@@ -1,1 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Elizabeth Orr</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,900;1,400;1,900&family=Raleway:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <style>
+        .navbar { background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%); }
+        .footer { background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%); }
+        
+        .page-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
 
+        .page-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .page-header h1 {
+            font-size: 3.5rem;
+            color: #ffd700;
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .page-header p {
+            font-size: 1.2rem;
+            color: #a0a0a0;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .portfolio-card {
+            background: linear-gradient(135deg, rgba(26, 31, 58, 0.8), rgba(26, 31, 58, 0.5));
+            border: 2px solid rgba(255, 215, 0, 0.2);
+            border-radius: 12px;
+            padding: 40px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .portfolio-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.1), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .portfolio-card:hover::before {
+            left: 100%;
+        }
+
+        .portfolio-card:hover {
+            border-color: #ffd700;
+            box-shadow: 0 0 40px rgba(255, 215, 0, 0.2);
+            transform: translateY(-10px);
+        }
+
+        .portfolio-icon {
+            font-size: 3rem;
+            color: #00d9ff;
+            margin-bottom: 15px;
+        }
+
+        .portfolio-card h3 {
+            font-size: 1.5rem;
+            color: #ffd700;
+            margin: 15px 0;
+            font-weight: 700;
+        }
+
+        .portfolio-card p {
+            color: #a0a0a0;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+
+        .tech-tag {
+            background: rgba(0, 217, 255, 0.1);
+            border: 1px solid #00d9ff;
+            color: #00d9ff;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 2.2rem;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">E.O</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-container">
+        
+        <div class="page-header">
+            <h1>Portfolio Highlights</h1>
+            <p>A curated selection of projects showcasing my expertise in controls engineering, automation, and software development</p>
+        </div>
+
+        <div class="portfolio-grid">
+
+            <div class="portfolio-card">
+                <div class="portfolio-icon">
+                    <i class="fas fa-fan"></i>
+                </div>
+                <h3>Chiller System Optimization</h3>
+                <p>Engineered and implemented stage-down logic for 20-chiller plant systems, reducing thermal overshooting and power fluctuations during partial system recovery.</p>
+                <div class="tech-tags">
+                    <span class="tech-tag">SCADA</span>
+                    <span class="tech-tag">PLC</span>
+                    <span class="tech-tag">Controls</span>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="portfolio-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <h3>Automated Workflow Systems</h3>
+                <p>Built Power Automate workflows that streamlined project data management, reducing manual processing time by 60% and improving accuracy across multiple systems.</p>
+                <div class="tech-tags">
+                    <span class="tech-tag">Power Automate</span>
+                    <span class="tech-tag">SharePoint</span>
+                    <span class="tech-tag">Excel</span>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="portfolio-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h3>Standardized VM Environment</h3>
+                <p>Developed a fully customized virtual machine with pre-configured software stack, reducing onboarding time for team members from days to minutes.</p>
+                <div class="tech-tags">
+                    <span class="tech-tag">FactoryTalk</span>
+                    <span class="tech-tag">RSLinx</span>
+                    <span class="tech-tag">Linux</span>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="portfolio-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Python Data Pipeline</h3>
+                <p>Created Python-based data processing scripts for HVAC system analysis, enabling real-time performance monitoring and predictive maintenance insights.</p>
+                <div class="tech-tags">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Data Analysis</span>
+                    <span class="tech-tag">Automation</span>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="portfolio-icon">
+                    <i class="fas fa-users-cog"></i>
+                </div>
+                <h3>Team Leadership & Development</h3>
+                <p>Transitioned from IO Checker to System Owner, managing cross-functional teams, implementing standardized procedures, and mentoring junior engineers in controls systems.</p>
+                <div class="tech-tags">
+                    <span class="tech-tag">Leadership</span>
+                    <span class="tech-tag">Mentoring</span>
+                    <span class="tech-tag">Process Design</span>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="portfolio-icon">
+                    <i class="fas fa-globe-americas"></i>
+                </div>
+                <h3>Personal Portfolio Website</h3>
+                <p>Designed and built this interactive portfolio using HTML, CSS, and JavaScript, featuring custom animations and responsive design for all devices.</p>
+                <div class="tech-tags">
+                    <span class="tech-tag">HTML/CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">GitHub Pages</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2025 Elizabeth Orr. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
