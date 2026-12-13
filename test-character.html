@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVG Character Test</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 15px;
+            border: 2px solid #ff6eb4;
+            max-width: 400px;
+        }
+        
+        h1 {
+            color: #ff6eb4;
+            margin-top: 0;
+        }
+        
+        svg {
+            width: 250px;
+            height: 300px;
+            margin: 20px 0;
+            filter: drop-shadow(0 0 20px rgba(255, 110, 180, 0.3));
+        }
+        
+        .subtitle {
+            color: #00d9ff;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+        
+        button {
+            background: #ff6eb4;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+        
+        button:hover {
+            background: #ff5a9e;
+        }
+        
+        @keyframes wave {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(20deg); }
+            50% { transform: rotate(-10deg); }
+            75% { transform: rotate(15deg); }
+        }
+        
+        @keyframes blink {
+            0%, 100% { height: 15px; }
+            50% { height: 2px; }
+        }
+        
+        @keyframes nod {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+        
+        @keyframes thumbsUp {
+            0% { transform: rotate(0deg) translateY(0); }
+            50% { transform: rotate(-10deg) translateY(-10px); }
+            100% { transform: rotate(0deg) translateY(0); }
+        }
+        
+        .waving {
+            animation: wave 0.6s ease-in-out 1;
+        }
+        
+        .nodding {
+            animation: nod 0.8s ease-in-out 1;
+        }
+        
+        .thumbs-up {
+            animation: thumbsUp 0.8s ease-in-out 1;
+        }
+        
+        .left-eye {
+            animation: blink 3s infinite;
+        }
+        
+        .right-eye {
+            animation: blink 3s infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Meet Elizabeth's Avatar</h1>
+        
+        <svg id="character" viewBox="0 0 200 320" xmlns="http://www.w3.org/2000/svg">
+            <!-- Hair -->
+            <path d="M 50 70 Q 40 30, 100 20 Q 160 30, 150 70" fill="#2c1810" stroke="#1a0f0a" stroke-width="2"/>
+            
+            <!-- Head -->
+            <circle cx="100" cy="90" r="45" fill="#f4c5b0" stroke="#d4a594" stroke-width="2"/>
+            
+            <!-- Left Eye White -->
+            <ellipse cx="80" cy="80" rx="12" ry="18" fill="#ffffff"/>
+            
+            <!-- Right Eye White -->
+            <ellipse cx="120" cy="80" rx="12" ry="18" fill="#ffffff"/>
+            
+            <!-- Left Iris/Pupil -->
+            <circle cx="82" cy="85" r="8" fill="#6b4423"/>
+            <circle cx="84" cy="82" r="3" fill="#ffffff"/>
+            
+            <!-- Right Iris/Pupil -->
+            <circle cx="118" cy="85" r="8" fill="#6b4423"/>
+            <circle cx="120" cy="82" r="3" fill="#ffffff"/>
+            
+            <!-- Eyebrows -->
+            <path d="M 65 65 Q 80 60, 95 65" stroke="#2c1810" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M 105 65 Q 120 60, 135 65" stroke="#2c1810" stroke-width="2" fill="none" stroke-linecap="round"/>
+            
+            <!-- Nose -->
+            <path d="M 100 90 L 100 110" stroke="#d4a594" stroke-width="2" fill="none" stroke-linecap="round"/>
+            
+            <!-- Mouth - Smile -->
+            <path d="M 85 120 Q 100 135, 115 120" stroke="#ff6eb4" stroke-width="3" fill="none" stroke-linecap="round"/>
+            
+            <!-- Neck -->
+            <rect x="85" y="130" width="30" height="15" fill="#f4c5b0"/>
+            
+            <!-- SAFETY VEST (PINK!) -->
+            <g id="vest">
+                <!-- Vest Body -->
+                <rect x="60" y="145" width="80" height="90" rx="5" fill="#ff6eb4" stroke="#ff5a9e" stroke-width="2"/>
+                
+                <!-- Vest Straps -->
+                <rect x="70" y="145" width="8" height="90" fill="#ff5a9e"/>
+                <rect x="122" y="145" width="8" height="90" fill="#ff5a9e"/>
+                
+                <!-- Yellow Reflective Strips (safety vest detail!) -->
+                <rect x="62" y="160" width="70" height="4" fill="#ffd700"/>
+                <rect x="62" y="190" width="70" height="4" fill="#ffd700"/>
+                <rect x="62" y="220" width="70" height="4" fill="#ffd700"/>
+            </g>
+            
+            <!-- Left Arm -->
+            <g id="leftArm">
+                <rect x="20" y="155" width="40" height="20" rx="10" fill="#f4c5b0" stroke="#d4a594" stroke-width="1"/>
+                <!-- Hand -->
+                <circle cx="18" cy="165" r="12" fill="#f4c5b0" stroke="#d4a594" stroke-width="1"/>
+            </g>
+            
+            <!-- Right Arm -->
+            <g id="rightArm">
+                <rect x="140" y="155" width="40" height="20" rx="10" fill="#f4c5b0" stroke="#d4a594" stroke-width="1"/>
+                <!-- Hand -->
+                <circle cx="182" cy="165" r="12" fill="#f4c5b0" stroke="#d4a594" stroke-width="1"/>
+            </g>
+            
+            <!-- Left Leg -->
+            <rect x="75" y="235" width="15" height="60" rx="7" fill="#2c3e50" stroke="#1a252f" stroke-width="1"/>
+            <!-- Left Shoe -->
+            <ellipse cx="82.5" cy="300" rx="12" ry="8" fill="#000000"/>
+            
+            <!-- Right Leg -->
+            <rect x="110" y="235" width="15" height="60" rx="7" fill="#2c3e50" stroke="#1a252f" stroke-width="1"/>
+            <!-- Right Shoe -->
+            <ellipse cx="117.5" cy="300" rx="12" ry="8" fill="#000000"/>
+            
+            <!-- Badge/Logo on Vest (optional flair) -->
+            <circle cx="100" cy="175" r="8" fill="#00d9ff" stroke="#ffd700" stroke-width="1"/>
+            <text x="100" y="180" font-size="8" fill="#0a0e27" text-anchor="middle" font-weight="bold">E</text>
+        </svg>
+        
+        <div class="subtitle">Engineer. Leader. Advocate.</div>
+        
+        <div style="margin-top: 30px;">
+            <button onclick="wave()">Wave 👋</button>
+            <button onclick="nod()">Nod 🤔</button>
+            <button onclick="thumbsUp()">Thumbs Up 👍</button>
+        </div>
+        
+        <p style="color: #00d9ff; font-size: 12px; margin-top: 20px;">
+            Try clicking the buttons to see animations!<br>
+            This character can be customized with your colors/style.
+        </p>
+    </div>
+    
+    <script>
+        const character = document.getElementById('character');
+        
+        function wave() {
+            const leftArm = document.getElementById('leftArm');
+            leftArm.classList.remove('waving');
+            void leftArm.offsetWidth; // Trigger reflow
+            leftArm.classList.add('waving');
+        }
+        
+        function nod() {
+            character.classList.remove('nodding');
+            void character.offsetWidth; // Trigger reflow
+            character.classList.add('nodding');
+        }
+        
+        function thumbsUp() {
+            const rightArm = document.getElementById('rightArm');
+            rightArm.classList.remove('thumbs-up');
+            void rightArm.offsetWidth; // Trigger reflow
+            rightArm.classList.add('thumbs-up');
+        }
+    </script>
+</body>
+</html>
